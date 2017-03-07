@@ -1,4 +1,4 @@
-This small instroduction to c++ is based on the work of Jorge Almeida.
+This small introduction to c++ is based on the work of Jorge Almeida.
 Check his pdf for additional information.
 
 Some interesting links:
@@ -11,7 +11,7 @@ We will use c++ functionalities to create code for our game. Later on we will pl
 
 first lets create a file:
 
-    cd ~/catkin_ws/src/rws2016/rws2016_moliveira/player_moliveira/src
+    cd ~/catkin_ws/src/rwsua2017/rwsua2017_moliveira/player_moliveira/src
     touch player_moliveira_node.cpp
 
 and paste the following inside the file:
@@ -217,7 +217,7 @@ In the following code, we created our own namespace. In addition, we are using a
 
 using namespace std;                                                                                    
 
-namespace rws2016_moliveira
+namespace rwsua2017_moliveira
 {
 
 class Player /*hidden for better visualization*/
@@ -225,12 +225,12 @@ class Player /*hidden for better visualization*/
 //Class myPlayer extends class Player
 class myPlayer: public Player /*hidden for better visualization*/
 
-} //end of namespace rws2016_moliveira
+} //end of namespace rwsua2017_moliveira
                                                                                                         
 int main()
 {
     //Creating an instance of class Player
-    rws2016_moliveira::myPlayer my_player("moliveira","green");
+    rwsua2017_moliveira::myPlayer my_player("moliveira","green");
     cout << "my_player.name is " << my_player.name << endl;
     cout << "team is " << my_player.getTeamName() << endl;                                              
 }
@@ -248,7 +248,7 @@ A class team should contain a list of players.
 
 using namespace std;                                                                                    
 
-namespace rws2016_moliveira
+namespace rwsua2017_moliveira
 {
 
 class Player /*hidden for better visualization*/
@@ -288,7 +288,7 @@ class Team
     vector<boost::shared_ptr<Player> > players;
 };  
 
-} //end of namespace rws2016_moliveira
+} //end of namespace rwsua2017_moliveira
 
 int main()
 {
@@ -298,7 +298,7 @@ int main()
     players.push_back("vsantos");
     players.push_back("pdias");
 
-    rws2016_moliveira::Team team("green", players);
+    rwsua2017_moliveira::Team team("green", players);
     team.printTeamInfo();
 } 
     
