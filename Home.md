@@ -6,7 +6,7 @@ March 2017.
 
 In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
-The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Game-descritpion) for a description of the game 
+The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Game-description) for a description of the game 
 
 # What we will learn to use from ROS
 
