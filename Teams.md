@@ -7,6 +7,10 @@ player_moliveira
 https://github.com/miguelriemoliveira/rwsua2017_moliveira
 
 #Team Green
+Joana Ferreira
 
+player_jferreira
+
+https://github.com/joanagilf/rwsua2017_jferreira
 
 #Team Blue
