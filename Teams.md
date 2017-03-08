@@ -14,3 +14,9 @@ player_jferreira
 https://github.com/joanagilf/rwsua2017_jferreira
 
 #Team Blue
+
+Diogo Correia
+
+player_dcorreia
+
+https://github.com/jdiogomc/rwsua2017_dcorreia
