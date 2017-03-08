@@ -1,3 +1,7 @@
+#Select your team 
+
+[Here](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Teams)
+
 # Introduction
 
 Instructions for the Ros Workshop 2017.
