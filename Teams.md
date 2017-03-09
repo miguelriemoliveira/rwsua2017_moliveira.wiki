@@ -20,3 +20,9 @@ Diogo Correia
 player_dcorreia
 
 https://github.com/jdiogomc/rwsua2017_dcorreia
+
+Vitor Silva
+
+player_vsilva
+
+https://github.com/VSilvaa/rwsua2017_vsilva
