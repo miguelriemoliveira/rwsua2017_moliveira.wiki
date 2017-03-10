@@ -12,6 +12,12 @@ player_bvieira
 
 https://github.com/bvieira21/rwsua2017_bvieira
 
+Bruno_Rocha
+
+player_brocha
+
+https://github.com/BrunoMMRocha/rwsua2017_brocha.git
+
 #Team Green
 Joana Ferreira
 
