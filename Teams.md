@@ -13,6 +13,12 @@ player_jferreira
 
 https://github.com/joanagilf/rwsua2017_jferreira
 
+Filipe Silva
+
+player_fsilva
+
+https://github.com/fsilva02/rwsua2017_fsilva
+
 #Team Blue
 
 Diogo Correia
