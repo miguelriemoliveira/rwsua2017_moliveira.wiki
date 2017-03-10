@@ -6,6 +6,12 @@ player_moliveira
 
 https://github.com/miguelriemoliveira/rwsua2017_moliveira
 
+Bruno Vieira
+
+player_bvieira
+
+https://github.com/bvieira21/rwsua2017_bvieira
+
 #Team Green
 Joana Ferreira
 
