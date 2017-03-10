@@ -33,6 +33,12 @@ player_dcorreia
 
 https://github.com/jdiogomc/rwsua2017_dcorreia
 
+Jorge Sousa
+
+player_jsousa
+
+https://github.com/blistering12/rwsua2017_jsousa
+
 Vitor Silva
 
 player_vsilva
