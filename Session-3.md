@@ -6,4 +6,13 @@ Things to do:
 4. Explain the referee (briefly)
 5. Publish rviz markers with the topic "bocas"
 6. Play some games and improve player and team intelligence
-7. Implement game query asking for point cloud classification (If we have time)
+7. Using the rosbag tool
+8. Implement game query asking for point cloud classification (If we have time)
+
+___
+
+Try to implement different behaviors and see how they work out.
+Follow the team leader
+Stay inside the arena
+Hunt closest prey
+Flee from closest hunter
