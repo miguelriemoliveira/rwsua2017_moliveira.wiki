@@ -12,7 +12,8 @@ Things to do:
 ___
 
 Try to implement different behaviors and see how they work out.
-Follow the team leader
-Stay inside the arena
-Hunt closest prey
-Flee from closest hunter
+
+1. Follow the team leader
+2. Stay inside the arena
+3. Hunt closest prey
+4. Flee from closest hunter
