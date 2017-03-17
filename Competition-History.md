@@ -8,9 +8,9 @@ Jogo 1: Equipa Vencedora -> BLUE
 
 -Red: 3
 
--Green: 0
+-Green: 1
 
--Blue: -1
+-Blue: -2
 
 
 Jogos (17/03/2017)  | Resultados
