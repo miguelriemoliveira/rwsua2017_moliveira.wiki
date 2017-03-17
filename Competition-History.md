@@ -11,7 +11,6 @@ Jogo 1: Equipa Vencedora -> BLUE
 -Blue: 
 
 
-Window Name  | Description
+Jogos (17/03/2017)  | Resultados
 ------------- | -------------
-INPUT BGR | Original input image. The final color detection is also written here.
-INPUT no_illum  | Illuminant removed image.
+Jogo 1: Equipa Vencedora -> BLUE | -Red:-3 -Green:-3 -Blue:6
