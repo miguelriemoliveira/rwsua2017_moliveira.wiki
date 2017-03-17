@@ -8,11 +8,11 @@ A partir do jogo 12 cada jogo vale x2
 
 ## Pontuação Final:
 
--Red: 5
+-Red: 3
 
 -Green: 3
 
--Blue: -1
+-Blue: 1
 
 Equipa Vencedora -> BLUE
 
@@ -29,4 +29,4 @@ Jogo 8: Equipa Vencedora -> GREEN | -Red:-5 -Green:-6 -Blue:-18
 Jogo 9: Equipa Vencedora -> GREEN | -Red:-15 -Green:-13 -Blue:-15
 Jogo 10: Equipa Vencedora -> BLUE | -Red:-9 -Green:-23 -Blue:-5
 Jogo 11: Equipa Vencedora -> GREEN | -Red:-18 -Green:-10 -Blue:-15
-Jogo 12: Equipa Vencedora -> RED | -Red:4 -Green:-10 -Blue:0
+Jogo 12: Equipa Vencedora -> BLUE | -Red:-8 -Green:-3 -Blue:1
