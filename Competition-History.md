@@ -8,7 +8,7 @@ Blue penalized twice for cheating: -2
 
 -Red: 3
 
--Green: 2
+-Green: 3
 
 -Blue: -1
 
