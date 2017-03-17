@@ -16,3 +16,4 @@ Jogos (17/03/2017)  | Resultados
 Jogo 1: Equipa Vencedora -> BLUE | -Red:-3 -Green:-3 -Blue:6
 Jogo 2: Equipa Vencedora -> RED | -Red:-3 -Green:-18 -Blue:-8
 Jogo 3: Equipa Vencedora -> RED | -Red:-2 -Green:-12 -Blue:-3
+Jogo 4: Equipa Vencedora -> BLUE | -Red:-5 -Green:-26 -Blue:-2
