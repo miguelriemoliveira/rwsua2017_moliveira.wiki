@@ -4,7 +4,7 @@ Blue penalized twice for cheating: -2
 
 # Jogos (17/03/2017)
 
-Jogo 1: Equipa Vencedora -> BLUE
+## Pontuação Final:
 
 -Red: 3
 
@@ -12,6 +12,7 @@ Jogo 1: Equipa Vencedora -> BLUE
 
 -Blue: -2
 
+Equipa Vencedora -> BLUE
 
 Jogos (17/03/2017)  | Resultados
 ------------- | -------------
