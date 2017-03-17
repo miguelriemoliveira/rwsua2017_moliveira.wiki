@@ -10,7 +10,7 @@ Blue penalized twice for cheating: -2
 
 -Green: 2
 
--Blue: -2
+-Blue: -1
 
 Equipa Vencedora -> BLUE
 
@@ -25,3 +25,4 @@ Jogo 6: Equipa Vencedora -> NONE | -Red:-15 -Green:-17 -Blue:-8
 Jogo 7: Equipa Vencedora -> RED | -Red:-4 -Green:-26 -Blue:-6
 Jogo 8: Equipa Vencedora -> GREEN | -Red:-5 -Green:-6 -Blue:-18
 Jogo 9: Equipa Vencedora -> GREEN | -Red:-15 -Green:-13 -Blue:-15
+Jogo 10: Equipa Vencedora -> BLUE | -Red:-9 -Green:-23 -Blue:-5
