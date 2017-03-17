@@ -14,7 +14,7 @@ A partir do jogo 12 cada jogo vale x2
 
 -Blue: 3
 
-Equipa Vencedora -> BLUE
+Equipa Vencedora -> RED
 
 Jogos (17/03/2017)  | Resultados
 ------------- | -------------
