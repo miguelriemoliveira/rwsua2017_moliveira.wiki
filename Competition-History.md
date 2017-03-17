@@ -4,11 +4,11 @@ Maintained by dcorreia who volunteered by being the last one to arrive!
 
 Jogo 1: Equipa Vencedora -> BLUE
 
--Red:
+-Red: 2
 
--Green:
+-Green: 0
 
--Blue: 
+-Blue: -2
 
 
 Jogos (17/03/2017)  | Resultados
