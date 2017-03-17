@@ -9,3 +9,9 @@ Jogo 1: Equipa Vencedora -> BLUE
 -Green:
 
 -Blue: 
+
+
+Window Name  | Description
+------------- | -------------
+INPUT BGR | Original input image. The final color detection is also written here.
+INPUT no_illum  | Illuminant removed image.
