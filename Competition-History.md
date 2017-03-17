@@ -8,7 +8,7 @@ A partir do jogo 12 cada jogo vale x2
 
 ## Pontuação Final:
 
--Red: 3
+-Red: 5
 
 -Green: 3
 
@@ -32,3 +32,5 @@ Jogo 11: Equipa Vencedora -> GREEN | -Red:-18 -Green:-10 -Blue:-15
 Jogo 12: Equipa Vencedora -> BLUE | -Red:-8 -Green:-3 -Blue:1
 Jogo 13: Equipa Vencedora -> BLUE | -Red:-5 -Green:-3 -Blue:1
 Jogo 14: Equipa Vencedora -> EMPATE | -Red:0 -Green:-3 -Blue:0
+Jogo 15: Equipa Vencedora -> EMPATE | -Red:0 -Green:-3 -Blue:0
+Jogo 16: Equipa Vencedora -> RED | -Red:2 -Green:-4 -Blue:-3
