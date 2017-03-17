@@ -22,4 +22,4 @@ Jogo 4: Equipa Vencedora -> NONE | -Red:-5 -Green:-26 -Blue:-2
 Jogo 5: Equipa Vencedora -> NONE | -Red:-10 -Green:-9 -Blue:-5
 Jogo 6: Equipa Vencedora -> NONE | -Red:-15 -Green:-17 -Blue:-8
 Jogo 7: Equipa Vencedora -> RED | -Red:-4 -Green:-26 -Blue:-6
-Jogo 8: Equipa Vencedora ->  | -Red: -Green: -Blue:
+Jogo 8: Equipa Vencedora -> GREEN | -Red:-5 -Green:-6 -Blue:-18
