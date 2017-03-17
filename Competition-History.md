@@ -12,7 +12,7 @@ A partir do jogo 12 cada jogo vale x2
 
 -Green: 3
 
--Blue: 1
+-Blue: 3
 
 Equipa Vencedora -> BLUE
 
@@ -30,3 +30,4 @@ Jogo 9: Equipa Vencedora -> GREEN | -Red:-15 -Green:-13 -Blue:-15
 Jogo 10: Equipa Vencedora -> BLUE | -Red:-9 -Green:-23 -Blue:-5
 Jogo 11: Equipa Vencedora -> GREEN | -Red:-18 -Green:-10 -Blue:-15
 Jogo 12: Equipa Vencedora -> BLUE | -Red:-8 -Green:-3 -Blue:1
+Jogo 13: Equipa Vencedora -> BLUE | -Red:-5 -Green:-3 -Blue:1
