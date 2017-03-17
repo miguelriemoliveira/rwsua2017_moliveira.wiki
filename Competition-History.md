@@ -31,3 +31,4 @@ Jogo 10: Equipa Vencedora -> BLUE | -Red:-9 -Green:-23 -Blue:-5
 Jogo 11: Equipa Vencedora -> GREEN | -Red:-18 -Green:-10 -Blue:-15
 Jogo 12: Equipa Vencedora -> BLUE | -Red:-8 -Green:-3 -Blue:1
 Jogo 13: Equipa Vencedora -> BLUE | -Red:-5 -Green:-3 -Blue:1
+Jogo 14: Equipa Vencedora -> EMPATE | -Red:0 -Green:-3 -Blue:0
