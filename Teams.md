@@ -49,6 +49,20 @@ Jorge Sousa
 
 player_jsousa
 
+
+José Correia <diogoc@live.ua.pt>,
+Vítor Silva <vans@live.ua.pt>,
+Filipe Silva <filipeasilva@live.ua.pt>,
+Joana Ferreira <joanagil@live.ua.pt>,
+Jorge Sousa <jorgemsousa@live.ua.pt>,
+Bruno Vieira <bruno.v@live.ua.pt>,
+Rafael Martins <rgm@live.ua.pt>,
+João Veloso <joaoveloso@live.ua.pt>,
+Miguel Oliveira <mriem@campus.ua.pt>,
+Paulo Dias <paulo.dias@ua.pt>,
+Filipe Silva <fmsilva@ua.pt>,
+Rui Moreira <rmoreira@ua.pt>
+
 https://github.com/blistering12/rwsua2017_jsousa
 
 Vitor Silva
